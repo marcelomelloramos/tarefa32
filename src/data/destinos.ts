@@ -1,13 +1,12 @@
-
 import type { Destino } from "../types/Destino";
 
+// Imagens locais WebP, redimensionadas e comprimidas para a Tarefa 32.
 export const destinos: Destino[] = [
   {
     id: 1,
     nome: "Rio de Janeiro",
     pais: "Brasil",
-    imagem:
-      "https://images.unsplash.com/photo-1700677866571-43199bcbc593",
+    imagem: "/destinos/rio.webp",
     descricao:
       "Praias famosas, montanhas impressionantes e o Cristo Redentor. Uma cidade que reúne natureza, cultura e alegria."
   },
@@ -15,8 +14,7 @@ export const destinos: Destino[] = [
     id: 2,
     nome: "Paris",
     pais: "França",
-    imagem:
-      "https://images.unsplash.com/photo-1502602898657-3e91760cbb34",
+    imagem: "/destinos/paris.webp",
     descricao:
       "Conheça a Torre Eiffel, os museus, a arquitetura histórica e os encantadores cafés da capital francesa."
   },
@@ -24,8 +22,7 @@ export const destinos: Destino[] = [
     id: 3,
     nome: "Kyoto",
     pais: "Japão",
-    imagem:
-      "https://images.unsplash.com/photo-1754672519474-b63317b52ccd",
+    imagem: "/destinos/kyoto.webp",
     descricao:
       "Explore templos tradicionais, jardins japoneses e a rica herança cultural de uma das cidades mais bonitas do Japão."
   },
@@ -33,10 +30,8 @@ export const destinos: Destino[] = [
     id: 4,
     nome: "Roma",
     pais: "Itália",
-    imagem:
-      "https://images.unsplash.com/photo-1552832230-c0197dd311b5",
+    imagem: "/destinos/roma.webp",
     descricao:
       "Viaje pela história conhecendo o Coliseu, as praças, os monumentos e a gastronomia italiana."
   }
 ];
-

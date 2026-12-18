@@ -1,15 +1,6 @@
-
 import type { NextConfig } from "next";
 
-const nextConfig: NextConfig = {
-  images: {
-    remotePatterns: [
-      {
-        protocol: "https",
-        hostname: "images.unsplash.com"
-      }
-    ]
-  }
-};
+// As imagens agora são locais. Não precisamos permitir domínios externos.
+const nextConfig: NextConfig = {};
 
 export default nextConfig;

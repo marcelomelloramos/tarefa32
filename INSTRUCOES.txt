@@ -1,0 +1,9 @@
+FINALIZAÇÃO DA TAREFA 32
+
+1) Copie/extraia o conteúdo do pacote na RAIZ do projeto portal-otimizado.
+2) Confira as quatro imagens WebP em public/destinos.
+3) Os relatórios HTML e PDF devem ser mantidos dentro de relatorios.
+4) Confira o README.md com as métricas medidas.
+5) Execute git status, git add ., git commit e publique em tarefa32.
+
+Este ZIP contém apenas documentação final, NÃO substitui o código otimizado existente.

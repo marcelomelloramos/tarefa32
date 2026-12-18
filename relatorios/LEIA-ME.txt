@@ -1,0 +1,13 @@
+Tarefa 32 - Relatórios de desempenho
+
+relatorio-antes.pdf: resumo fiel dos dados extraídos do Lighthouse Mobile original.
+
+Para a entrega, mantenha também o HTML original do Lighthouse, já salvo
+no seu computador, e exporte uma captura de tela da avaliação inicial.
+
+Após aplicar as otimizações e executar novo Lighthouse usando a MESMA
+página (/destinos), MESMO modo Mobile e servidor de produção,
+salve a captura/HTML de DEPOIS nesta pasta.
+
+Somente depois desses resultados vamos preencher o README definitivo com
+valores reais de antes/depois.
